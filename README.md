@@ -1,7 +1,7 @@
 # Simulação 3D de dispositivos Alexa com recursos visuais para PCD
 
 ## Objetivo
-Este projeto teve como objetivo o desenvolvimento de um simulador 3D com recursos visuais para PCD, com o objetivo de fazer a diferença na vida dessas pessoas.
+Este projeto tem como objetivo o desenvolvimento de um simulador 3D com recursos visuais para PCD, com o objetivo de fazer a diferença na vida dessas pessoas.
 
 ## Linguagens de programação utilizadas
 - JavaFX
