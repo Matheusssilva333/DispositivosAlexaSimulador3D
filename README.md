@@ -11,4 +11,4 @@ Este projeto tem como objetivo o desenvolvimento de um simulador 3D com recursos
 - Claude (Como ferramenta auxiliar)
 
 ## Segurança
-Esse projeto usa a biblioteca de segurança DOMpurify para proteger contra ataques XXS.
+Esse projeto vai usar a biblioteca de segurança DOMpurify para proteger contra ataques XXS.
